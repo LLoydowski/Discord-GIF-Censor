@@ -1,4 +1,5 @@
 # Discord GIF Censor
+## A extension to censor GIFs on Discord. If you use Discord at work or school, this extension is for you.
 
 ### How to install:
 
