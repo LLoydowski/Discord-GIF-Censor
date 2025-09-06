@@ -1,0 +1,15 @@
+.loadingOverlay_af017a img,
+.loadingOverlay_af017a video {
+   filter: blur(25px) brightness(0.5);
+   transition: all 0.3s;
+}
+
+.loadingOverlay_af017a:hover img,
+.loadingOverlay_af017a:hover video {
+   filter: blur(0px) brightness(1);
+}
+
+.imageContainer__0f481:hover img,
+.imageContainer__0f481:hover video {
+   filter: blur(0px) brightness(1);
+}
